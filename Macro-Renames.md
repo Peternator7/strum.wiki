@@ -15,7 +15,7 @@ The table below shows for each macro, the corresponding feature flag, and the na
 | `Display` |verbose-display-name | `StrumDisplay` |
 | `EnumIter` |verbose-enumiter-name | `StrumEnumIter` |
 | `EnumMessage` |verbose-enummessage-name | `StrumEnumMessage` |
-| `EnumProperty` |verbose-enumproperty-name | `StrumProperty` |
+| `EnumProperty` |verbose-enumproperty-name | `StrumEnumProperty` |
 | `EnumDiscriminants` |verbose-enumdiscriminants-name | `StrumEnumDiscriminants` |
 | `EnumCount` |verbose-enumcount-name | `StrumEnumCount` |
 
