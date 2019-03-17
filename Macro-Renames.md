@@ -1,8 +1,6 @@
 **Not Deployed yet**
 
-# Macro Renames
-
-In versions of Rust prior to 1.31.0, Rust didn't support importing macros by path. 
+In versions of Rust prior to [1.31.0](https://blog.rust-lang.org/2018/12/06/Rust-1.31-and-rust-2018.html#module-system-changes), Rust didn't support importing macros by path. 
 They could only be brought into scope by `#[macro_use]`. This can create collisions if two packages export the same macros. 
 See issue [#30](https://github.com/Peternator7/strum/issues/30) for an example. To workaround this, Strum supports renaming specific macros using feature flags. 
 The table below shows for each macro, the corresponding feature flag, and the name of the macro after the feature is enabled.
