@@ -5,6 +5,8 @@ This will respect the `serialize_all` attribute on the `enum` (like `#[strum(ser
 
 ```rust
 use strum::{EnumString, EnumVariantNames};
+// You need to import the trait.
+use strum::VariantNames;
 
 #[derive(EnumString, EnumVariantNames)]
 #[strum(serialize_all = "kebab_case")]
@@ -18,7 +20,7 @@ enum Color {
 fn main() {
     // This is what you get:
     assert_eq!(
-        &Color::variants(),
+        &Color::VARIANTS,
         &["red", "blue", "yellow", "rebecca-purple"]
     );
     
@@ -26,7 +28,7 @@ fn main() {
     let args = clap::App::new("app")
         .arg(Arg::with_name("color")
             .long("color")
-            .possible_values(&Color::variants())
+            .possible_values(&Color::VARIANTS)
             .case_insensitive(true))
         .get_matches();
 
