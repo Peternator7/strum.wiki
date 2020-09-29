@@ -42,7 +42,7 @@ Custom attributes are applied to a variant by adding `#[strum(parameter="value")
 - `to_string="..."`: Similar to `serialize`. This value will be included when using `FromStr()`. More importantly,
    this specifies what text to use when calling `variant.to_string()` with the `ToString` derivation, or when calling `variant.as_ref()` with `AsRefStr`.
 
-- `default="true"`: Applied to a single variant of an enum. The variant must be a Tuple-like
+- `default`: Applied to a single variant of an enum. The variant must be a Tuple-like
    variant with a single piece of data that can be create from a `&str` i.e. `T: From<&str>`.
    The generated code will now return the variant with the input string captured as shown below
    instead of failing.
@@ -56,7 +56,7 @@ Custom attributes are applied to a variant by adding `#[strum(parameter="value")
     The plugin will fail if the data doesn't implement From<&str>. You can only have one `default`
     on your enum.
 
-- `disabled="true"`: removes variant from generated code.
+- `disabled`: removes variant from generated code.
 
 - `message=".."`: Adds a message to enum variant. This is used in conjunction with the `EnumMessage`
    trait to associate a message with a variant. If `detailed_message` is not provided,
